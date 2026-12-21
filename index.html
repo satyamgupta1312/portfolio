@@ -4,712 +4,468 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Satyam Gupta | Product Manager, Consumer Growth</title>
+    <meta name="description" content="Satyam Gupta, Product Manager for Consumer Growth at Apna Mart. Data, CRM and Search work, plus the tools built to ship it.">
+    <meta name="theme-color" content="#fafafa">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-    <!-- Photo Expand Overlay -->
-    <div class="photo-overlay" id="photoOverlay">
-        <div class="photo-overlay-bg"></div>
-        <button class="photo-overlay-close" id="photoClose"><i class="fas fa-xmark"></i></button>
-        <img src="satyam.jpg" alt="Satyam Gupta">
-        <div class="photo-overlay-info">
-            <p class="photo-overlay-name">SATYAM GUPTA</p>
-            <p class="photo-overlay-role">Product Manager, Consumer Growth</p>
-        </div>
+    <a class="sr-only" href="#main">Skip to content</a>
+
+    <div class="topbar">
+        <b>Product Manager, Consumer Growth</b> at Apna Mart, Bengaluru
+        <a href="Satyam_Gupta_Resume.pdf" target="_blank" rel="noopener">Résumé &rarr;</a>
     </div>
 
-    <!-- Cursor Glow -->
-    <div class="cursor-glow" id="cursorGlow"></div>
-
-    <!-- Sidebar Nav -->
-    <nav class="sidebar" id="sidebar">
-        <a href="#hero" class="sidebar-logo">
-            <img src="satyam.jpg" alt="SG" class="sidebar-avatar">
+    <header class="nav">
+        <a class="brand" href="#top">
+            <img src="satyam.jpg" alt="">
+            <span>Satyam Gupta</span>
         </a>
-        <ul class="sidebar-links" id="navLinks">
-            <li><a href="#about"><span class="sidebar-dot"></span><span class="sidebar-text">About</span></a></li>
-            <li><a href="#skills"><span class="sidebar-dot"></span><span class="sidebar-text">Skills</span></a></li>
-            <li><a href="#experience"><span class="sidebar-dot"></span><span class="sidebar-text">Experience</span></a></li>
-            <li><a href="#projects"><span class="sidebar-dot"></span><span class="sidebar-text">Projects</span></a></li>
-            <li><a href="#education"><span class="sidebar-dot"></span><span class="sidebar-text">Education</span></a></li>
-            <li><a href="#contact"><span class="sidebar-dot"></span><span class="sidebar-text">Contact</span></a></li>
-        </ul>
-        <div class="sidebar-bottom">
-            <a href="#" id="downloadCV" class="sidebar-cv-btn" title="Download CV"><i class="fas fa-download"></i></a>
-            <a href="https://www.linkedin.com/in/satyam-gupta-a0737a1a5/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <div class="nav-pill">
+            <button class="nav-menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>Menu</button>
+            <a class="nav-cta" href="Satyam_Gupta_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+            <nav class="nav-menu" id="menu" aria-label="Page sections">
+                <a href="#focus">Data, CRM and Search</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
         </div>
-    </nav>
+        <nav class="nav-links" aria-label="Quick links">
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-    <!-- Mobile Nav Toggle -->
-    <button class="mobile-nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
+    <main id="main">
+        <section class="hero" id="top">
+            <div class="wrap">
+                <div class="pills">
+                    <span class="pill"><b>Now</b>Consumer Growth at Apna Mart</span>
+                    <span class="pill tint"><b>4+ yrs</b>Support operations to product, one company</span>
+                </div>
+                <h1>
+                    A growth PM <span class="tile" id="photoTile" role="button" tabindex="0" aria-label="View photo"><img src="satyam.jpg" alt=""></span> who reads the data.<br>
+                    <span class="dim">And ships</span> <span class="accent">the fix.</span>
+                </h1>
+                <p class="hero-sub">I own the consumer app growth roadmap at Apna Mart, a quick-commerce grocery app in 4 states. I size problems in SQL, then build the tool that solves them.</p>
+                <ul class="wins" aria-label="Focus areas">
+                    <li>Data: BigQuery, ClickHouse, Mixpanel</li>
+                    <li>CRM: CleverTap journeys and push</li>
+                    <li>Search: keywords, ranking, funnels</li>
+                </ul>
+                <div class="cta">
+                    <a class="btn dark" href="#focus">See the work &rarr;</a>
+                    <a class="btn" href="#projects">Projects</a>
+                    <a class="btn" href="#contact">Get in touch</a>
+                </div>
 
-    <!-- Hero Section - Mouse Parallax -->
-    <section class="hero" id="hero">
-        <!-- Parallax Layers -->
-        <div class="parallax-scene" id="parallaxScene">
-            <!-- Layer 0 - Deep Background Stars -->
-            <div class="parallax-layer" data-depth="0.03">
-                <div class="stars-field">
-                    <div class="star" style="top:10%;left:15%;--delay:0s;--size:2px"></div>
-                    <div class="star" style="top:20%;left:80%;--delay:1.2s;--size:3px"></div>
-                    <div class="star" style="top:60%;left:25%;--delay:0.5s;--size:2px"></div>
-                    <div class="star" style="top:30%;left:60%;--delay:2s;--size:1px"></div>
-                    <div class="star" style="top:80%;left:70%;--delay:0.8s;--size:2px"></div>
-                    <div class="star" style="top:45%;left:90%;--delay:1.5s;--size:3px"></div>
-                    <div class="star" style="top:70%;left:10%;--delay:0.3s;--size:1px"></div>
-                    <div class="star" style="top:15%;left:45%;--delay:1.8s;--size:2px"></div>
-                    <div class="star" style="top:85%;left:40%;--delay:2.5s;--size:1px"></div>
-                    <div class="star" style="top:50%;left:55%;--delay:0.7s;--size:2px"></div>
-                    <div class="star" style="top:5%;left:35%;--delay:1s;--size:3px"></div>
-                    <div class="star" style="top:90%;left:85%;--delay:1.3s;--size:1px"></div>
+                <div class="stats reveal">
+                    <div class="stat"><div class="stat-n">4<span>+</span></div><div class="stat-l">years at Apna Mart</div></div>
+                    <div class="stat"><div class="stat-n">&#8377;36L</div><div class="stat-l">saved per year by SAM, my price benchmarking platform</div></div>
+                    <div class="stat"><div class="stat-n">20<span>+</span></div><div class="stat-l">KPIs on the daily leadership dashboard</div></div>
+                    <div class="stat"><div class="stat-n">3,600<span>+</span></div><div class="stat-l">SKUs price-benchmarked across cities</div></div>
                 </div>
             </div>
+        </section>
 
-            <!-- Layer 1 - Far Background Orbs -->
-            <div class="parallax-layer" data-depth="0.06">
-                <div class="orb orb-1"></div>
-                <div class="orb orb-2"></div>
-            </div>
+        <p class="statement reveal">
+            <b>Acquisition, activation, retention and repeat purchase.</b> I work the whole loop: find the leak in the data, bring users back through CRM, and make sure Search shows them <em>the right product.</em>
+        </p>
 
-            <!-- Layer 2 - Mid Background Gradient Mesh -->
-            <div class="parallax-layer" data-depth="0.12">
-                <div class="gradient-mesh mesh-1"></div>
-                <div class="gradient-mesh mesh-2"></div>
-            </div>
-
-            <!-- Layer 3 - Floating Geometric Shapes -->
-            <div class="parallax-layer" data-depth="0.2">
-                <div class="geo-shape ring ring-1"></div>
-                <div class="geo-shape ring ring-2"></div>
-                <div class="geo-shape diamond diamond-1"></div>
-            </div>
-
-            <!-- Layer 4 - Main Text (sits between layers) -->
-            <div class="parallax-layer" data-depth="0.08">
-                <div class="hero-content">
-                    <div class="hero-label">
-                        <span class="line"></span>
-                        <span>PRODUCT MANAGER, CONSUMER GROWTH</span>
-                        <span class="line"></span>
-                    </div>
-                    <h1 class="hero-name">
-                        <span class="name-line" data-text="SATYAM">SATYAM</span>
-                        <span class="name-line name-outline" data-text="GUPTA">GUPTA</span>
-                    </h1>
-                    <div class="hero-tech-scroll">
-                <div class="hero-tech-track">
-                    <span>SQL</span><span class="tech-dot"></span>
-                    <span>BigQuery</span><span class="tech-dot"></span>
-                    <span>ClickHouse</span><span class="tech-dot"></span>
-                    <span>Mixpanel</span><span class="tech-dot"></span>
-                    <span>Python</span><span class="tech-dot"></span>
-                    <span>TypeScript</span><span class="tech-dot"></span>
-                    <span>JavaScript</span><span class="tech-dot"></span>
-                    <span>React</span><span class="tech-dot"></span>
-                    <span>Node.js</span><span class="tech-dot"></span>
-                    <span>FastAPI</span><span class="tech-dot"></span>
-                    <span>PostgreSQL</span><span class="tech-dot"></span>
-                    <span>Docker</span><span class="tech-dot"></span>
-                    <span>Cloud Run</span><span class="tech-dot"></span>
-                    <span>MCP</span><span class="tech-dot"></span>
-                    <!-- Duplicate for seamless loop -->
-                    <span>SQL</span><span class="tech-dot"></span>
-                    <span>BigQuery</span><span class="tech-dot"></span>
-                    <span>ClickHouse</span><span class="tech-dot"></span>
-                    <span>Mixpanel</span><span class="tech-dot"></span>
-                    <span>Python</span><span class="tech-dot"></span>
-                    <span>TypeScript</span><span class="tech-dot"></span>
-                    <span>JavaScript</span><span class="tech-dot"></span>
-                    <span>React</span><span class="tech-dot"></span>
-                    <span>Node.js</span><span class="tech-dot"></span>
-                    <span>FastAPI</span><span class="tech-dot"></span>
-                    <span>PostgreSQL</span><span class="tech-dot"></span>
-                    <span>Docker</span><span class="tech-dot"></span>
-                    <span>Cloud Run</span><span class="tech-dot"></span>
-                    <span>MCP</span><span class="tech-dot"></span>
+        <section class="sec" id="focus">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="eyebrow">What I work on</div>
+                    <h2>Data, CRM and Search. One growth loop.</h2>
+                    <p>Three areas I work in every week. Pick one to see what I built and analysed.</p>
                 </div>
-            </div>
-                    <div class="hero-cta">
-                        <a href="#projects" class="btn btn-glow">
-                            <span>View My Work</span>
-                            <i class="fas fa-arrow-right"></i>
-                        </a>
-                        <a href="#contact" class="btn btn-ghost">
-                            <span>Get in Touch</span>
-                        </a>
+                <div class="focus reveal">
+                    <div class="tabs" role="tablist" aria-label="Focus areas">
+                        <button class="tab" role="tab" id="tab-data" aria-controls="panel-data" aria-selected="true" tabindex="0">Data</button>
+                        <button class="tab" role="tab" id="tab-crm" aria-controls="panel-crm" aria-selected="false" tabindex="-1">CRM</button>
+                        <button class="tab" role="tab" id="tab-search" aria-controls="panel-search" aria-selected="false" tabindex="-1">Search</button>
                     </div>
-                </div>
-            </div>
-
-            <!-- Layer 5 - Foreground Particles -->
-            <div class="parallax-layer" data-depth="0.35">
-                <div class="geo-shape dot dot-1"></div>
-                <div class="geo-shape dot dot-2"></div>
-                <div class="geo-shape dot dot-3"></div>
-                <div class="geo-shape cross cross-1"></div>
-                <div class="geo-shape line-shape line-1"></div>
-            </div>
-
-            <!-- Layer 6 - Closest Foreground -->
-            <div class="parallax-layer" data-depth="0.5">
-                <div class="fog fog-left"></div>
-                <div class="fog fog-right"></div>
-            </div>
-        </div>
-
-        <!-- Social Strip (visible only on desktop alongside sidebar) -->
-        <div class="hero-social-strip">
-            <a href="mailto:satyamgupta1312@gmail.com"><i class="fas fa-envelope"></i></a>
-            <a href="tel:+918987725306"><i class="fas fa-phone"></i></a>
-            <div class="social-line"></div>
-        </div>
-
-        <!-- Scroll Indicator -->
-        <div class="scroll-cue">
-            <div class="scroll-line"></div>
-            <span>SCROLL</span>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section" id="about">
-        <div class="container">
-            <div class="section-header" data-aos>
-                <span class="section-number">01</span>
-                <h2 class="section-title">About Me</h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="about-grid" data-aos>
-                <div class="about-text">
-                    <p class="about-lead">I'm the <span class="highlight">Product Manager for Consumer Growth</span> at Apna Mart, a quick-commerce grocery app operating across 4 states.</p>
-                    <p>4+ years with <strong>The Fleet Labs (Apna Mart)</strong>, moving from support operations into product. I own the <strong>growth roadmap</strong> across acquisition, activation, retention, and repeat purchase.</p>
-                    <p>I combine <strong>SQL-led analysis</strong> (BigQuery, ClickHouse, Mixpanel) with hands-on building — shipping end-to-end from PRD to release using <strong>AI-assisted development</strong>, including a <strong>price benchmarking platform saving ₹36L per year</strong>.</p>
-                    <div class="about-tech-stack">
-                        <span class="tech-chip"><i class="fas fa-database"></i> SQL</span>
-                        <span class="tech-chip"><i class="fas fa-warehouse"></i> BigQuery</span>
-                        <span class="tech-chip"><i class="fas fa-table"></i> ClickHouse</span>
-                        <span class="tech-chip"><i class="fas fa-chart-line"></i> Mixpanel</span>
-                        <span class="tech-chip"><i class="fab fa-python"></i> Python</span>
-                        <span class="tech-chip"><i class="fas fa-code"></i> TypeScript</span>
-                        <span class="tech-chip"><i class="fab fa-js"></i> JavaScript</span>
-                        <span class="tech-chip"><i class="fab fa-react"></i> React</span>
-                        <span class="tech-chip"><i class="fab fa-node-js"></i> Node.js</span>
-                        <span class="tech-chip"><i class="fas fa-bolt"></i> FastAPI</span>
-                        <span class="tech-chip"><i class="fab fa-docker"></i> Docker</span>
-                        <span class="tech-chip"><i class="fas fa-robot"></i> MCP</span>
-                    </div>
-                </div>
-                <div class="about-metrics">
-                    <div class="metric">
-                        <div class="metric-value" data-count="4">0</div>
-                        <div class="metric-label">Years of<br>Experience</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value" data-count="20">0</div>
-                        <div class="metric-label">KPIs on the<br>Daily Dashboard</div>
-                    </div>
-                    <div class="metric">
-                        <div class="metric-value" data-count="3600">0</div>
-                        <div class="metric-label">SKUs Price<br>Benchmarked</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section section-dark" id="skills">
-        <div class="container">
-            <div class="section-header" data-aos>
-                <span class="section-number">02</span>
-                <h2 class="section-title">Skills & Tools</h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="skills-orbit" data-aos>
-                <div class="skills-flex">
-                    <div class="skill-pill" data-tilt>
-                        <i class="fas fa-chart-line"></i>
-                        <div>
-                            <h3>Product & Growth</h3>
-                            <span>Product Strategy & Roadmapping &bull; Growth & Experimentation (A/B Testing) &bull; Funnel, Cohort & Retention Analysis &bull; PRD & User Stories &bull; Go-to-Market & Partnerships &bull; Pricing & Monetization</span>
+                    <div class="tabpanel active" role="tabpanel" id="panel-data" aria-labelledby="tab-data">
+                        <div class="tp-lead">
+                            <h3>Dashboards the team opens every day.</h3>
+                            <p>I build the metrics layer for growth: funnels, cohorts and experiment reads, straight from app events and orders.</p>
+                            <div class="tp-tools"><span>SQL</span><span>BigQuery</span><span>ClickHouse</span><span>Mixpanel</span><span>Streamlit</span><span>Metabase</span><span>Cloud Run</span></div>
                         </div>
-                    </div>
-                    <div class="skill-pill" data-tilt>
-                        <i class="fas fa-database"></i>
-                        <div>
-                            <h3>Data & Analytics</h3>
-                            <span>SQL &bull; BigQuery &bull; ClickHouse &bull; Mixpanel &bull; Metabase &bull; CleverTap &bull; Singular &bull; Streamlit &bull; Advanced Excel</span>
-                        </div>
-                    </div>
-                    <div class="skill-pill" data-tilt>
-                        <i class="fas fa-brain"></i>
-                        <div>
-                            <h3>AI</h3>
-                            <span>AI-Assisted Development &bull; Prompt Engineering &bull; LLM Product Integration &bull; AI Agents &bull; Model Context Protocol (MCP)</span>
-                        </div>
-                    </div>
-                    <div class="skill-pill" data-tilt>
-                        <i class="fas fa-code"></i>
-                        <div>
-                            <h3>Engineering</h3>
-                            <span>Python &bull; TypeScript &bull; JavaScript &bull; React &bull; Node.js &bull; Express &bull; NestJS &bull; FastAPI &bull; PostgreSQL &bull; Redis &bull; Docker &bull; Google Cloud (Cloud Run) &bull; Playwright &bull; Git</span>
-                        </div>
-                    </div>
-                    <div class="skill-pill" data-tilt>
-                        <i class="fas fa-people-arrows"></i>
-                        <div>
-                            <h3>Ways of Working & Tools</h3>
-                            <span>Data-Driven Decision Making & KPI Tracking &bull; Cross-Functional Stakeholder Management &bull; Agile & Scrum &bull; Process Automation &bull; Figma &bull; JIRA &bull; ClickUp</span>
-                        </div>
-                    </div>
-                    <div class="skill-pill" data-tilt>
-                        <i class="fas fa-globe"></i>
-                        <div>
-                            <h3>Languages</h3>
-                            <span>English &bull; Hindi</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Experience Section -->
-    <section class="section" id="experience">
-        <div class="container">
-            <div class="section-header" data-aos>
-                <span class="section-number">03</span>
-                <h2 class="section-title">Experience</h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="exp-company" data-aos>
-                <h3>The Fleet Labs Technologies Pvt. Ltd. (Apna Mart)</h3>
-                <p>4+ years with the company, moving from support operations into product and consumer growth.</p>
-            </div>
-            <div class="timeline" data-aos>
-                <div class="timeline-track"></div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot active"></div>
-                    <div class="timeline-card" data-tilt>
-                        <div class="timeline-date">Sep 2026 &ndash; Present</div>
-                        <h3>Product Manager, Consumer Growth</h3>
-                        <ul>
-                            <li>Own the consumer app growth roadmap across acquisition, activation, retention, and repeat purchase; run a prioritized A/B testing program across 4 funnel surfaces (homepage, search, cart, checkout), sizing each test by conversion and revenue impact and measuring launches through Mixpanel funnels and SQL cohort analysis.</li>
-                            <li>Negotiated and launched a gated-community acquisition pilot with MyGate (7 societies, 91 lifts) at ₹1,000 per lift, backed by a society-level penetration analysis and CAC model with per-society QR attribution.</li>
-                            <li>Lead bank card-offer partnerships, including an SBI Credit Card cashback program: coupon configuration and cashback reconciliation across Pine Labs, Razorpay POS, and Cashfree.</li>
+                        <ul class="tp-list">
+                            <li><b>Live metrics dashboard</b>Streamlit on Cloud Run over BigQuery orders and ClickHouse app events. 20+ KPIs for the daily leadership review.</li>
+                            <li><b>Session funnel</b>App open, store assigned, add to cart, order. With date compare and cuts by city and new versus repeat users.</li>
+                            <li><b>New-user funnel</b>Install to first order within 7 days, joining Singular attribution with app events and orders.</li>
+                            <li><b>Cohort matrix</b>Month of first store assignment against month of first order, written in ClickHouse SQL.</li>
+                            <li><b>Experiment reads</b>A/B test tracker that uses difference-in-differences across store groups.</li>
+                            <li><b>Category deep dives</b>Add-to-cart split by source (search, category page, homepage widget) with same-session order rate, plus a monthly buying-cycle study across online and offline.</li>
+                            <li><b>Coupon abuse investigation</b>SQL fingerprinting that surfaced 555 fraud-ring accounts on the new-user coupon.</li>
                         </ul>
                     </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card" data-tilt>
-                        <div class="timeline-date">Jan 2026 &ndash; Aug 2026</div>
-                        <h3>Product Engineer</h3>
-                        <ul>
-                            <li>Owned the full lifecycle (PRD to release) and built Optimus, a widget CMS that lets operations and marketing merchandise the consumer app homepage daily with no engineering involvement.</li>
-                            <li>Took an on-demand service vertical from zero to live, spanning 20+ order states, rider assignment, and real-time tracking.</li>
-                            <li>Ran a churn win-back campaign for approx. 136K lapsed online customers using 3 segmented coupon cohorts with repeat-rate tracking.</li>
-                            <li>Investigated new-user coupon abuse with SQL fingerprinting, surfacing 555 fraud-ring accounts and approx. ₹14.3L in leaked discounts, and delivered action recommendations to leadership.</li>
+                    <div class="tabpanel" role="tabpanel" id="panel-crm" aria-labelledby="tab-crm">
+                        <div class="tp-lead">
+                            <h3>Bring users back, and prove it against a control.</h3>
+                            <p>Lifecycle journeys, push notifications and win-back campaigns on CleverTap, each one measured against a holdout.</p>
+                            <div class="tp-tools"><span>CleverTap</span><span>BigQuery</span><span>Apps Script</span><span>Cloud Run</span><span>Slack</span><span>Vercel</span></div>
+                        </div>
+                        <ul class="tp-list">
+                            <li><b>Journey audit</b>Checked the live CleverTap journeys against the plan row by row, and read each result against its control group.</li>
+                            <li><b>Lifecycle journey design</b>Designed six journeys, from habit building to win-back, with a fixed 20% holdout assigned in BigQuery by hashed user ID.</li>
+                            <li><b>Push performance analysis</b>Three months of push notifications cut by state, month, send hour and theme. The findings fed the next copy bank.</li>
+                            <li><b>Daily push engine</b>Rows in a Google Sheet become CleverTap campaigns across push, WhatsApp and SMS. Stores without stock are skipped.</li>
+                            <li><b>CRM dashboards</b>Channel and journey performance (entered, goal, boost over control) refreshed daily, plus the CRM View dashboard on Vercel.</li>
+                            <li><b>Push permission tracking</b>Daily pipeline showing who has push switched off and which users CleverTap can no longer reach.</li>
+                            <li><b>Churn win-back</b>Campaign for approx. 136K lapsed online customers using 3 segmented coupon cohorts with repeat-rate tracking.</li>
                         </ul>
                     </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card" data-tilt>
-                        <div class="timeline-date">Sep 2025 &ndash; Dec 2025</div>
-                        <h3>Automation Product Manager</h3>
-                        <ul>
-                            <li>Launched SAM, an in-house price benchmarking platform that saved ₹36L per year by replacing a third-party vendor.</li>
-                            <li>Automated marketing and engagement data pipelines across CleverTap and Singular, cutting manual reporting effort by 80%.</li>
-                            <li>Delivered a KPI dashboard with 20+ metrics (funnel, DAU, retention, operational health) on BigQuery and ClickHouse for daily leadership review.</li>
-                            <li>Automated store-wise price updates for FMCG and commodity catalogs with BigQuery verify-and-retry checks and Slack alerts.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card" data-tilt>
-                        <div class="timeline-date">Feb 2024 &ndash; Aug 2025</div>
-                        <h3>Product Operations Manager</h3>
-                        <ul>
-                            <li>Analyzed user behavior in Mixpanel and prioritized 50+ bug fixes using SQL-based impact sizing.</li>
-                            <li>Redesigned triage and release workflows, cutting ticket resolution time by 30% across the product team.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card" data-tilt>
-                        <div class="timeline-date">Dec 2021 &ndash; Jan 2024</div>
-                        <h3>Technical Support and Operations Lead</h3>
-                        <ul>
-                            <li>Led GRN audit and SLA management to 100% compliance while resolving escalated technical issues at high CSAT.</li>
-                            <li>Trained and onboarded 20+ store and operations staff on internal tools and process standards.</li>
+                    <div class="tabpanel" role="tabpanel" id="panel-search" aria-labelledby="tab-search">
+                        <div class="tp-lead">
+                            <h3>Search is where intent shows up.</h3>
+                            <p>I study what people type, what they get back, and whether it ends in an order. Then I fix what ranks first.</p>
+                            <div class="tp-tools"><span>ClickHouse</span><span>BigQuery</span><span>Python</span><span>SQL</span></div>
+                        </div>
+                        <ul class="tp-list">
+                            <li><b>Browse versus search</b>Compared add-to-cart and order conversion for search and browse sessions across 38 categories and 1,400+ product types.</li>
+                            <li><b>Keyword study</b>Three months of search keywords: which few keywords drive most search add-to-carts, and which return zero results.</li>
+                            <li><b>Search quality report</b>Daily job that flags keywords whose top result is out of stock, the wrong product type, or missing its category.</li>
+                            <li><b>Ranking fix in production</b>Added aliases so the right staple ranks first for a common keyword.</li>
+                            <li><b>Search to add-to-cart metric</b>Tracked by master category and geography.</li>
+                            <li><b>Search chip widget (PRD)</b>Spec for a console-controlled chip beside the search bar, with its own click event and no app release needed.</li>
+                            <li><b>Search-based push targeting (proposal)</b>Used search event metadata (product type, brand, out-of-stock flag) to propose push targeting for users who search but do not order.</li>
                         </ul>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section class="section section-dark" id="projects">
-        <div class="container">
-            <div class="section-header" data-aos>
-                <span class="section-number">04</span>
-                <h2 class="section-title">Projects</h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="projects-note" data-aos>
-                <i class="fas fa-wand-magic-sparkles"></i>
-                <p>Code is AI-assisted — the logic, product thinking, architecture, and user flows are entirely mine.</p>
-            </div>
-            <div class="projects-masonry" data-aos>
-                <div class="project-card project-featured" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Consumer App</div>
-                    <div class="project-icon-wrap"><i class="fas fa-puzzle-piece"></i></div>
-                    <h3>Optimus — Consumer App Merchandising CMS</h3>
-                    <p>Full-stack <strong>WYSIWYG drag-and-drop CMS</strong> that powers the Apna Mart consumer app homepage. The old system was tricky and painful — rebuilt it from scratch with a <strong>config-driven widget architecture</strong>. Makers drag widgets (Product Rails, Collection Banners, Mastheads) inside a <strong>phone emulator preview</strong>, configure them visually, and submit through a <strong>Maker-Checker approval workflow</strong>. On approval, widgets deploy directly to the production Django backend. Features undo/redo, version history, product catalog integration, and multi-environment (PROD/UAT) support.</p>
-                    <div class="project-tags">
-                        <span>React</span>
-                        <span>Express</span>
-                        <span>BigQuery</span>
-                        <span>ClickHouse</span>
-                        <span>Metabase</span>
-                        <span>Vercel</span>
-                    </div>
-                    <a href="https://github.com/satyamgupta546/optimus" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code</a>
-                    <a href="https://optimus-app-teal.vercel.app" target="_blank" class="project-link" style="margin-left:16px"><i class="fas fa-arrow-up-right-from-square"></i> Live Demo</a>
+        <section class="band" id="experience">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="eyebrow amber">Experience</div>
+                    <h2>Five roles. One company.</h2>
+                    <p>The Fleet Labs Technologies Pvt. Ltd. (Apna Mart), Bengaluru. From support operations into product and consumer growth.</p>
                 </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — New Business Model</div>
-                    <div class="project-icon-wrap"><i class="fas fa-shirt"></i></div>
-                    <h3>istrE3 — On-Demand Ironing Service</h3>
-                    <p>A new business model I architected for Apna Mart — full-stack platform for on-demand clothes ironing. 20+ state order machine, QR bag scanning, rider assignment, hub zones, and real-time WebSocket tracking.</p>
-                    <div class="project-tags">
-                        <span>NestJS</span>
-                        <span>React</span>
-                        <span>PostgreSQL</span>
-                        <span>Redis</span>
-                        <span>Docker</span>
-                        <span>Kotlin</span>
-                    </div>
-                    <a href="https://github.com/satyamgupta546/istrE32" target="_blank" class="project-link"><i class="fab fa-github"></i> Android App Code</a>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Saves ₹36L/yr</div>
-                    <div class="project-icon-wrap"><i class="fas fa-tags"></i></div>
-                    <h3>SAM — Price Benchmark</h3>
-                    <p>Competitor price intelligence pipeline that replaced a third-party service, saving <strong>₹36L/year</strong>. Playwright scraping across Blinkit, JioMart, DMart & more, matching <strong>3,600+ SKUs</strong> via a multi-stage matching engine (EAN, brand, weight, fuzzy name, MRP). Multi-city Cloud Run jobs with IP rotation, BigQuery storage, and styled Excel reports.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Playwright</span>
-                        <span>BigQuery</span>
-                        <span>Cloud Run</span>
-                        <span>rapidfuzz</span>
-                    </div>
-                    <a href="https://github.com/satyamgupta546/Price-benchmark" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code</a>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — AI Tooling</div>
-                    <div class="project-icon-wrap"><i class="fas fa-robot"></i></div>
-                    <h3>Homepage Ops MCP Server</h3>
-                    <p>Model Context Protocol server that lets AI assistants create and bulk-deploy homepage widgets with two-phase confirmation.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>MCP</span>
-                        <span>BigQuery</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Android</div>
-                    <div class="project-icon-wrap"><i class="fas fa-location-dot"></i></div>
-                    <h3>TrackMate — Location Tracker</h3>
-                    <p>Real-time GPS tracking Android app with background foreground service, trip history, and OpenStreetMap integration. No Google Maps dependency.</p>
-                    <div class="project-tags">
-                        <span>Kotlin</span>
-                        <span>Jetpack Compose</span>
-                        <span>Supabase</span>
-                    </div>
-                    <a href="https://github.com/satyamgupta546/trackpro-android-app" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code</a>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Admin Panel</div>
-                    <div class="project-icon-wrap"><i class="fas fa-map-location-dot"></i></div>
-                    <h3>TrackPro Admin Dashboard</h3>
-                    <p>Web admin dashboard to monitor tracked users, view location history on Leaflet maps, manage geofence zones, and review trip logs with auto-refresh.</p>
-                    <div class="project-tags">
-                        <span>React 19</span>
-                        <span>Leaflet</span>
-                        <span>Supabase</span>
-                        <span>Recharts</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart</div>
-                    <div class="project-icon-wrap"><i class="fab fa-slack"></i></div>
-                    <h3>Geofence Bot — Slack Automation</h3>
-                    <p>Slack bot that automates geofence updates for stores. Parses WKT geometry, shows approval workflow with map screenshots, and calls ApnaMart API on approval.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>Slack SDK</span>
-                        <span>Shapely</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Fun</div>
-                    <div class="project-icon-wrap"><i class="fas fa-heart"></i></div>
-                    <h3>Your Yes Portal</h3>
-                    <p>Romantic proposal web app with multi-stage flow, evasive "No" button, confetti celebration, love letter, timeline, and AI Cupid feature.</p>
-                    <div class="project-tags">
-                        <span>TypeScript</span>
-                        <span>React</span>
-                        <span>Framer Motion</span>
-                        <span>Supabase</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Personal — AI</div>
-                    <div class="project-icon-wrap"><i class="fas fa-microphone-lines"></i></div>
-                    <h3>J.A.R.V.I.S — AI Voice Assistant</h3>
-                    <p>Voice-controlled, Alexa-like AI home assistant powered by Gemini. Smart home control (Tuya), Slack office automation, MacBook desktop agent, and command tag routing over WebSocket.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>FastAPI</span>
-                        <span>Gemini</span>
-                        <span>WebSocket</span>
-                        <span>Tuya API</span>
-                        <span>Slack API</span>
-                    </div>
-                    <a href="https://github.com/satyamgupta546/jarvis-ai" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code</a>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Analytics</div>
-                    <div class="project-icon-wrap"><i class="fas fa-chart-line"></i></div>
-                    <h3>App Metrics Dashboard</h3>
-                    <p>Multi-page Streamlit dashboard on Cloud Run serving 20+ product & ops KPIs — funnels, DAU, retention cohorts, widget funnels, CRM stats — over BigQuery + ClickHouse with parallel queries and a GCS precompute cache refreshed every 2 hours.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Streamlit</span>
-                        <span>BigQuery</span>
-                        <span>ClickHouse</span>
-                        <span>Cloud Run</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Internal Tool</div>
-                    <div class="project-icon-wrap"><i class="fas fa-file-invoice"></i></div>
-                    <h3>Store Expense + Infra Ticketing</h3>
-                    <p>Dual-product platform used across ~200 stores — expense approvals with a multi-step, role-gated workflow and 4-level budgets (store→city→state→global), plus an infra ticketing system with TAT tracking and lifecycle management.</p>
-                    <div class="project-tags">
-                        <span>React</span>
-                        <span>TypeScript</span>
-                        <span>Express</span>
-                        <span>BigQuery</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Pricing Ops</div>
-                    <div class="project-icon-wrap"><i class="fas fa-indian-rupee-sign"></i></div>
-                    <h3>Store-wise Price Updater</h3>
-                    <p>Cloud Run web app for store-wise FMCG and commodity price updates. Upload CSVs and close the laptop — a long-running Cloud Run Job batch-updates prices, verifies them in BigQuery, retries failures, saves item-level history, and posts the result to Slack.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Flask</span>
-                        <span>Cloud Run</span>
-                        <span>BigQuery</span>
-                        <span>GCS</span>
-                        <span>Slack</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — CRM</div>
-                    <div class="project-icon-wrap"><i class="fas fa-bullhorn"></i></div>
-                    <h3>CRM View — CleverTap CRM Dashboard</h3>
-                    <p>Moved the team's Apps Script CRM dashboard to Vercel and now maintain and extend it: journey experiments with control groups, an at-risk funnel, and push-permission reporting over CleverTap data in BigQuery, refreshed by scheduled BigQuery procedures. The original Apps Script code runs in a Node VM behind a sign-in.</p>
-                    <div class="project-tags">
-                        <span>Node.js</span>
-                        <span>Vercel</span>
-                        <span>BigQuery</span>
-                        <span>CleverTap</span>
-                        <span>Cloud Scheduler</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Data Pipeline</div>
-                    <div class="project-icon-wrap"><i class="fas fa-bell-slash"></i></div>
-                    <h3>PN Permission Tracking</h3>
-                    <p>Daily pipeline that derives each app user's push-notification permission from app-launch events — who has push on or off, monthly on→off switches, and users CleverTap can no longer reach. Feeds the PN Permission tab of CRM View.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>ClickHouse</span>
-                        <span>BigQuery</span>
-                        <span>Cloud Run</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Store Automation</div>
-                    <div class="project-icon-wrap"><i class="fas fa-egg"></i></div>
-                    <h3>Egg Tray Gate</h3>
-                    <p>Cloud Run Job that switches egg products on or off per store every 30 minutes based on live packing-tray stock, with a hysteresis band so stores don't flip-flop. Every run and change is logged to a Google Sheet. Replaced an Apps Script that acted on stale data.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>Cloud Run Jobs</span>
-                        <span>BigQuery</span>
-                        <span>Google Sheets</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Apna Mart — Ads</div>
-                    <div class="project-icon-wrap"><i class="fas fa-bag-shopping"></i></div>
-                    <h3>Google Merchant Feed + Product Page</h3>
-                    <p>Co-built with the engineering team: Google Shopping product feeds with per-region pricing generated from live BigQuery across 3 states, plus a live product page that shares the same price source so feed and landing-page prices always match.</p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>BigQuery</span>
-                        <span>Google Merchant Center</span>
-                        <span>Docker</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Cross-Platform</div>
-                    <div class="project-icon-wrap"><i class="fas fa-mobile-screen"></i></div>
-                    <h3>TrackPro — Flutter App</h3>
-                    <p>Cross-platform rebuild of the location tracker in Flutter: background tracking, trip history and distance goals, zone polygons on OpenStreetMap, and GitHub Actions builds for iOS and Android.</p>
-                    <div class="project-tags">
-                        <span>Flutter</span>
-                        <span>Dart</span>
-                        <span>flutter_map</span>
-                        <span>GitHub Actions</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
-                </div>
-                <div class="project-card" data-tilt>
-                    <div class="project-glow"></div>
-                    <div class="project-badge">Elogcart — HRMS</div>
-                    <div class="project-icon-wrap"><i class="fas fa-id-badge"></i></div>
-                    <h3>eLog HRMS</h3>
-                    <p>Full HR management system: employee records, payroll with PDF payslips, leave, attendance, expense claims, announcements, and role-based access (Admin / Manager / Employee) with two-factor authentication.</p>
-                    <div class="project-tags">
-                        <span>React 19</span>
-                        <span>FastAPI</span>
-                        <span>Prisma</span>
-                        <span>SQLite</span>
-                        <span>Tailwind CSS</span>
-                    </div>
-                    <span class="project-link project-link-private"><i class="fas fa-lock"></i> Private Repository</span>
+                <div class="roles">
+                    <article class="role">
+                        <div class="role-when">Sep 2026 &ndash; Present<br><b>Current</b></div>
+                        <div>
+                            <h3>Product Manager, Consumer Growth</h3>
+                            <ul>
+                                <li>Own the consumer app growth roadmap across acquisition, activation, retention, and repeat purchase; run a prioritized A/B testing program across 4 funnel surfaces (homepage, search, cart, checkout), sizing each test by conversion and revenue impact and measuring launches through Mixpanel funnels and SQL cohort analysis.</li>
+                                <li>Negotiated and launched a gated-community acquisition pilot with MyGate (7 societies, 91 lifts) at ₹1,000 per lift, backed by a society-level penetration analysis and CAC model with per-society QR attribution.</li>
+                                <li>Lead bank card-offer partnerships, including an SBI Credit Card cashback program: coupon configuration and cashback reconciliation across Pine Labs, Razorpay POS, and Cashfree.</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="role">
+                        <div class="role-when">Jan 2026 &ndash; Aug 2026</div>
+                        <div>
+                            <h3>Product Engineer</h3>
+                            <ul>
+                                <li>Owned the full lifecycle (PRD to release) and built Optimus, a widget CMS that lets operations and marketing merchandise the consumer app homepage daily with no engineering involvement.</li>
+                                <li>Took an on-demand service vertical from zero to live, spanning 20+ order states, rider assignment, and real-time tracking.</li>
+                                <li>Ran a churn win-back campaign for approx. 136K lapsed online customers using 3 segmented coupon cohorts with repeat-rate tracking.</li>
+                                <li>Investigated new-user coupon abuse with SQL fingerprinting, surfacing 555 fraud-ring accounts and approx. ₹14.3L in leaked discounts, and delivered action recommendations to leadership.</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="role">
+                        <div class="role-when">Sep 2025 &ndash; Dec 2025</div>
+                        <div>
+                            <h3>Automation Product Manager</h3>
+                            <ul>
+                                <li>Launched SAM, an in-house price benchmarking platform that saved ₹36L per year by replacing a third-party vendor.</li>
+                                <li>Automated marketing and engagement data pipelines across CleverTap and Singular, cutting manual reporting effort by 80%.</li>
+                                <li>Delivered a KPI dashboard with 20+ metrics (funnel, DAU, retention, operational health) on BigQuery and ClickHouse for daily leadership review.</li>
+                                <li>Automated store-wise price updates for FMCG and commodity catalogs with BigQuery verify-and-retry checks and Slack alerts.</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="role">
+                        <div class="role-when">Feb 2024 &ndash; Aug 2025</div>
+                        <div>
+                            <h3>Product Operations Manager</h3>
+                            <ul>
+                                <li>Analyzed user behavior in Mixpanel and prioritized 50+ bug fixes using SQL-based impact sizing.</li>
+                                <li>Redesigned triage and release workflows, cutting ticket resolution time by 30% across the product team.</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="role">
+                        <div class="role-when">Dec 2021 &ndash; Jan 2024</div>
+                        <div>
+                            <h3>Technical Support and Operations Lead</h3>
+                            <ul>
+                                <li>Led GRN audit and SLA management to 100% compliance while resolving escalated technical issues at high CSAT.</li>
+                                <li>Trained and onboarded 20+ store and operations staff on internal tools and process standards.</li>
+                            </ul>
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Education Section -->
-    <section class="section" id="education">
-        <div class="container">
-            <div class="section-header" data-aos>
-                <span class="section-number">05</span>
-                <h2 class="section-title">Education</h2>
-                <div class="title-line"></div>
+        <section class="sec" id="projects">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="eyebrow red">Projects</div>
+                    <h2>22 projects. Built end to end.</h2>
+                    <p>Internal tools, data pipelines and apps. Code is AI-assisted; the logic, product thinking, architecture and user flows are mine.</p>
+                </div>
+                <div class="grid" id="projectGrid">
+                    <article class="card wide">
+                        <div class="badge">Apna Mart — Consumer App</div>
+                        <h3>Optimus — Consumer App Merchandising CMS</h3>
+                        <p>Full-stack <strong>WYSIWYG drag-and-drop CMS</strong> that powers the Apna Mart consumer app homepage. The old system was tricky and painful — rebuilt it from scratch with a <strong>config-driven widget architecture</strong>. Makers drag widgets (Product Rails, Collection Banners, Mastheads) inside a <strong>phone emulator preview</strong>, configure them visually, and submit through a <strong>Maker-Checker approval workflow</strong>. On approval, widgets deploy directly to the production Django backend. Features undo/redo, version history, product catalog integration, and multi-environment (PROD/UAT) support.</p>
+                        <div class="tags"><span>React</span><span>Express</span><span>BigQuery</span><span>ClickHouse</span><span>Metabase</span><span>Vercel</span></div>
+                        <div class="card-links"><a href="https://github.com/satyamgupta546/optimus" target="_blank" rel="noopener">View Code &rarr;</a><a href="https://optimus-app-teal.vercel.app" target="_blank" rel="noopener">Live Demo &rarr;</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="badge">Apna Mart — Saves ₹36L/yr</div>
+                        <h3>SAM — Price Benchmark</h3>
+                        <p>Competitor price intelligence pipeline that replaced a third-party service, saving <strong>₹36L/year</strong>. Playwright scraping across Blinkit, JioMart, DMart & more, matching <strong>3,600+ SKUs</strong> via a multi-stage matching engine (EAN, brand, weight, fuzzy name, MRP). Multi-city Cloud Run jobs with IP rotation, BigQuery storage, and styled Excel reports.</p>
+                        <div class="tags"><span>Python</span><span>Playwright</span><span>BigQuery</span><span>Cloud Run</span><span>rapidfuzz</span></div>
+                        <div class="card-links"><a href="https://github.com/satyamgupta546/Price-benchmark" target="_blank" rel="noopener">View Code &rarr;</a></div>
+                    </article>
+                    <article class="card">
+                        <div class="badge">Apna Mart — Analytics</div>
+                        <h3>App Metrics Dashboard</h3>
+                        <p>Multi-page Streamlit dashboard on Cloud Run serving 20+ product & ops KPIs — funnels, DAU, retention cohorts, widget funnels, CRM stats — over BigQuery + ClickHouse with parallel queries and a GCS precompute cache refreshed every 2 hours.</p>
+                        <div class="tags"><span>Python</span><span>Streamlit</span><span>BigQuery</span><span>ClickHouse</span><span>Cloud Run</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="badge">Apna Mart — CRM</div>
+                        <h3>CRM View — CleverTap CRM Dashboard</h3>
+                        <p>Moved the team's Apps Script CRM dashboard to Vercel and now maintain and extend it: journey experiments with control groups, an at-risk funnel, and push-permission reporting over CleverTap data in BigQuery, refreshed by scheduled BigQuery procedures. The original Apps Script code runs in a Node VM behind a sign-in.</p>
+                        <div class="tags"><span>Node.js</span><span>Vercel</span><span>BigQuery</span><span>CleverTap</span><span>Cloud Scheduler</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="badge">Apna Mart — Search</div>
+                        <h3>Search Quality Report</h3>
+                        <p>Daily report on app search that flags keywords whose top result is out of stock, the wrong product type, or missing its category, and suggests alias changes for a human to review.</p>
+                        <div class="tags"><span>Python</span><span>BigQuery</span><span>SQL</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="badge">Apna Mart — CRM</div>
+                        <h3>Daily PN Engine</h3>
+                        <p>Sheet-driven push, WhatsApp and SMS engine: each row in a Google Sheet becomes a CleverTap campaign, and stores without stock are skipped automatically.</p>
+                        <div class="tags"><span>Apps Script</span><span>CleverTap API</span><span>Google Sheets</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="badge">Apna Mart — Data Pipeline</div>
+                        <h3>PN Permission Tracking</h3>
+                        <p>Daily pipeline that derives each app user's push-notification permission from app-launch events — who has push on or off, monthly on→off switches, and users CleverTap can no longer reach. Feeds the PN Permission tab of CRM View.</p>
+                        <div class="tags"><span>Python</span><span>ClickHouse</span><span>BigQuery</span><span>Cloud Run</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card">
+                        <div class="badge">Apna Mart — AI Tooling</div>
+                        <h3>Homepage Ops MCP Server</h3>
+                        <p>Model Context Protocol server that lets AI assistants create and bulk-deploy homepage widgets with two-phase confirmation.</p>
+                        <div class="tags"><span>Python</span><span>MCP</span><span>BigQuery</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart — New Business Model</div>
+                        <h3>istrE3 — On-Demand Ironing Service</h3>
+                        <p>A new business model I architected for Apna Mart — full-stack platform for on-demand clothes ironing. 20+ state order machine, QR bag scanning, rider assignment, hub zones, and real-time WebSocket tracking.</p>
+                        <div class="tags"><span>NestJS</span><span>React</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span><span>Kotlin</span></div>
+                        <div class="card-links"><a href="https://github.com/satyamgupta546/istrE32" target="_blank" rel="noopener">Android App Code &rarr;</a></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Android</div>
+                        <h3>TrackMate — Location Tracker</h3>
+                        <p>Real-time GPS tracking Android app with background foreground service, trip history, and OpenStreetMap integration. No Google Maps dependency.</p>
+                        <div class="tags"><span>Kotlin</span><span>Jetpack Compose</span><span>Supabase</span></div>
+                        <div class="card-links"><a href="https://github.com/satyamgupta546/trackpro-android-app" target="_blank" rel="noopener">View Code &rarr;</a></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Admin Panel</div>
+                        <h3>TrackPro Admin Dashboard</h3>
+                        <p>Web admin dashboard to monitor tracked users, view location history on Leaflet maps, manage geofence zones, and review trip logs with auto-refresh.</p>
+                        <div class="tags"><span>React 19</span><span>Leaflet</span><span>Supabase</span><span>Recharts</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart</div>
+                        <h3>Geofence Bot — Slack Automation</h3>
+                        <p>Slack bot that automates geofence updates for stores. Parses WKT geometry, shows approval workflow with map screenshots, and calls ApnaMart API on approval.</p>
+                        <div class="tags"><span>Python</span><span>Flask</span><span>Slack SDK</span><span>Shapely</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Fun</div>
+                        <h3>Your Yes Portal</h3>
+                        <p>Romantic proposal web app with multi-stage flow, evasive "No" button, confetti celebration, love letter, timeline, and AI Cupid feature.</p>
+                        <div class="tags"><span>TypeScript</span><span>React</span><span>Framer Motion</span><span>Supabase</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Personal — AI</div>
+                        <h3>J.A.R.V.I.S — AI Voice Assistant</h3>
+                        <p>Voice-controlled, Alexa-like AI home assistant powered by Gemini. Smart home control (Tuya), Slack office automation, MacBook desktop agent, and command tag routing over WebSocket.</p>
+                        <div class="tags"><span>Python</span><span>FastAPI</span><span>Gemini</span><span>WebSocket</span><span>Tuya API</span><span>Slack API</span></div>
+                        <div class="card-links"><a href="https://github.com/satyamgupta546/jarvis-ai" target="_blank" rel="noopener">View Code &rarr;</a></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart — Internal Tool</div>
+                        <h3>Store Expense + Infra Ticketing</h3>
+                        <p>Dual-product platform used across ~200 stores — expense approvals with a multi-step, role-gated workflow and 4-level budgets (store→city→state→global), plus an infra ticketing system with TAT tracking and lifecycle management.</p>
+                        <div class="tags"><span>React</span><span>TypeScript</span><span>Express</span><span>BigQuery</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart — Pricing Ops</div>
+                        <h3>Store-wise Price Updater</h3>
+                        <p>Cloud Run web app for store-wise FMCG and commodity price updates. Upload CSVs and close the laptop — a long-running Cloud Run Job batch-updates prices, verifies them in BigQuery, retries failures, saves item-level history, and posts the result to Slack.</p>
+                        <div class="tags"><span>Python</span><span>Flask</span><span>Cloud Run</span><span>BigQuery</span><span>GCS</span><span>Slack</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart — Store Automation</div>
+                        <h3>Egg Tray Gate</h3>
+                        <p>Cloud Run Job that switches egg products on or off per store every 30 minutes based on live packing-tray stock, with a hysteresis band so stores don't flip-flop. Every run and change is logged to a Google Sheet. Replaced an Apps Script that acted on stale data.</p>
+                        <div class="tags"><span>Python</span><span>Cloud Run Jobs</span><span>BigQuery</span><span>Google Sheets</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart — Ads</div>
+                        <h3>Google Merchant Feed + Product Page</h3>
+                        <p>Co-built with the engineering team: Google Shopping product feeds with per-region pricing generated from live BigQuery across 3 states, plus a live product page that shares the same price source so feed and landing-page prices always match.</p>
+                        <div class="tags"><span>Python</span><span>BigQuery</span><span>Google Merchant Center</span><span>Docker</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Cross-Platform</div>
+                        <h3>TrackPro — Flutter App</h3>
+                        <p>Cross-platform rebuild of the location tracker in Flutter: background tracking, trip history and distance goals, zone polygons on OpenStreetMap, and GitHub Actions builds for iOS and Android.</p>
+                        <div class="tags"><span>Flutter</span><span>Dart</span><span>flutter_map</span><span>GitHub Actions</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Elogcart — HRMS</div>
+                        <h3>eLog HRMS</h3>
+                        <p>Full HR management system: employee records, payroll with PDF payslips, leave, attendance, expense claims, announcements, and role-based access (Admin / Manager / Employee) with two-factor authentication.</p>
+                        <div class="tags"><span>React 19</span><span>FastAPI</span><span>Prisma</span><span>SQLite</span><span>Tailwind CSS</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart — CRM</div>
+                        <h3>PN Draft Pipeline</h3>
+                        <p>Nightly pipeline that writes the next day's push notification drafts for 3 states, reviews them, and sends them to Slack for sign-off. Runs as a Cloud Run Job.</p>
+                        <div class="tags"><span>Python</span><span>Cloud Run Jobs</span><span>Slack</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                    <article class="card is-extra">
+                        <div class="badge">Apna Mart — Store Ops</div>
+                        <h3>Store Closure Automation</h3>
+                        <p>Daily job that creates coupons for customers of a closing store, verifies them twice, syncs the affected customers to CleverTap, and rebuilds the calling list.</p>
+                        <div class="tags"><span>Python</span><span>Cloud Run Jobs</span><span>BigQuery</span><span>CleverTap</span></div>
+                        <div class="card-links"><span class="private">Private repository</span></div>
+                    </article>
+                </div>
+                <div class="more"><button class="btn" id="moreBtn" aria-expanded="false">Show 14 more projects</button></div>
             </div>
-            <div class="edu-grid" data-aos>
-                <div class="edu-card" data-tilt>
-                    <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
-                    <h3>Bachelor of Commerce</h3>
-                    <p>IGNOU</p>
-                    <span class="edu-year">Pursuing</span>
-                </div>
-                <div class="edu-card" data-tilt>
-                    <div class="edu-icon"><i class="fas fa-school"></i></div>
-                    <h3>Intermediate (12th)</h3>
-                    <p>Gossner College, Ranchi</p>
-                    <span class="edu-year">2020</span>
-                </div>
-                <div class="edu-card" data-tilt>
-                    <div class="edu-icon"><i class="fas fa-book-open"></i></div>
-                    <h3>Matriculation (10th)</h3>
-                    <p>International Public School</p>
-                    <span class="edu-year">2018</span>
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="section section-dark" id="contact">
-        <div class="container">
-            <div class="section-header" data-aos>
-                <span class="section-number">06</span>
-                <h2 class="section-title">Let's Connect</h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="contact-wrap" data-aos>
-                <p class="contact-lead">Have an opportunity or just want to say hello?</p>
-                <a href="mailto:satyamgupta1312@gmail.com" class="contact-email-big">satyamgupta1312@gmail.com</a>
-                <div class="contact-links">
-                    <a href="tel:+918987725306" class="contact-link">
-                        <i class="fas fa-phone"></i>
-                        <span>+91 8987725306</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/satyam-gupta-a0737a1a5/" target="_blank" class="contact-link">
-                        <i class="fab fa-linkedin-in"></i>
-                        <span>LinkedIn</span>
-                    </a>
+        <section class="sec" id="skills">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="eyebrow green">Skills</div>
+                    <h2>What I work with.</h2>
                 </div>
-                <a href="#" id="downloadCVMain" class="btn btn-glow cv-download-btn">
-                    <i class="fas fa-download"></i>
-                    <span>Download Resume</span>
-                </a>
+                <div class="skills reveal">
+                    <div class="skill"><h3>Product & Growth</h3><p>Product Strategy & Roadmapping &middot; Growth & Experimentation (A/B Testing) &middot; Funnel, Cohort & Retention Analysis &middot; PRD & User Stories &middot; Go-to-Market & Partnerships &middot; Pricing & Monetization</p></div>
+                    <div class="skill"><h3>Data & Analytics</h3><p>SQL &middot; BigQuery &middot; ClickHouse &middot; Mixpanel &middot; Metabase &middot; CleverTap &middot; Singular &middot; Streamlit &middot; Advanced Excel</p></div>
+                    <div class="skill"><h3>AI</h3><p>AI-Assisted Development &middot; Prompt Engineering &middot; LLM Product Integration &middot; AI Agents &middot; Model Context Protocol (MCP)</p></div>
+                    <div class="skill"><h3>Engineering</h3><p>Python &middot; TypeScript &middot; JavaScript &middot; React &middot; Node.js &middot; Express &middot; NestJS &middot; FastAPI &middot; PostgreSQL &middot; Redis &middot; Docker &middot; Google Cloud (Cloud Run) &middot; Playwright &middot; Git</p></div>
+                    <div class="skill"><h3>Ways of Working & Tools</h3><p>Data-Driven Decision Making & KPI Tracking &middot; Cross-Functional Stakeholder Management &middot; Agile & Scrum &middot; Process Automation &middot; Figma &middot; JIRA &middot; ClickUp</p></div>
+                    <div class="skill"><h3>Languages</h3><p>English &middot; Hindi</p></div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-inner">
-            <p>&copy; 2026 Satyam Gupta</p>
-            <p>Designed with purpose.</p>
+        <section class="sec" id="education">
+            <div class="wrap">
+                <div class="sec-head reveal">
+                    <div class="eyebrow">Education</div>
+                    <h2>Education.</h2>
+                </div>
+                <div class="edu reveal">
+                    <div class="edu-card"><h3>Bachelor of Commerce</h3><p>IGNOU</p><span>Pursuing</span></div>
+                    <div class="edu-card"><h3>Intermediate (12th)</h3><p>Gossner College, Ranchi</p><span>2020</span></div>
+                    <div class="edu-card"><h3>Matriculation (10th)</h3><p>International Public School</p><span>2018</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="final" id="contact">
+            <div class="eyebrow">Contact</div>
+            <h2>Have a growth problem? <em>Let's talk.</em></h2>
+            <p>An opportunity, a question, or just hello.</p>
+            <a class="mail" href="mailto:satyamgupta1312@gmail.com">satyamgupta1312@gmail.com</a>
+            <div class="cta">
+                <a class="btn dark" href="Satyam_Gupta_Resume.pdf" target="_blank" rel="noopener">Download résumé &rarr;</a>
+                <a class="btn" href="tel:+918987725306">+91 8987725306</a>
+                <a class="btn" href="https://www.linkedin.com/in/satyam-gupta-a0737a1a5/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="foot">
+        <div class="wrap">
+            <div class="foot-grid">
+                <div class="foot-about">
+                    <a class="brand" href="#top"><img src="satyam.jpg" alt=""><span>Satyam Gupta</span></a>
+                    <p>Product Manager, Consumer Growth. Bengaluru, India.</p>
+                </div>
+                <nav aria-label="Explore">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#focus">Data, CRM and Search</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                    </ul>
+                </nav>
+                <nav aria-label="Code">
+                    <h4>Code</h4>
+                    <ul>
+                        <li><a href="https://github.com/satyamgupta546/optimus" target="_blank" rel="noopener">Optimus</a></li>
+                        <li><a href="https://github.com/satyamgupta546/Price-benchmark" target="_blank" rel="noopener">SAM</a></li>
+                        <li><a href="https://github.com/satyamgupta546/jarvis-ai" target="_blank" rel="noopener">J.A.R.V.I.S</a></li>
+                    </ul>
+                </nav>
+                <nav aria-label="Contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="mailto:satyamgupta1312@gmail.com">Email</a></li>
+                        <li><a href="https://www.linkedin.com/in/satyam-gupta-a0737a1a5/" target="_blank" rel="noopener">LinkedIn</a></li>
+                        <li><a href="Satyam_Gupta_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="foot-base">
+                <span>&copy; 2026 Satyam Gupta</span>
+                <span>Designed with purpose.</span>
+            </div>
         </div>
     </footer>
+
+    <div class="photo-overlay" id="photoOverlay" aria-hidden="true">
+        <button id="photoClose" aria-label="Close photo">&times;</button>
+        <img src="satyam.jpg" alt="Satyam Gupta">
+    </div>
 
     <script src="script.js"></script>
 </body>
